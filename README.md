@@ -4,7 +4,7 @@
 
 # Hello, I'm Tejas Mahakalkar 👋
 
-💻 A 20 Y/O Developer from India 🇮🇳  
+💻 A 22 Y/O Developer from India 🇮🇳  
 🌱 Passionate about building impactful solutions through AI and Web Development  
 🎓 Computer Science Undergraduate | Final Year
 
@@ -27,6 +27,16 @@
 
 😊 Fun fact: I can spend hours training models — and still get excited over a single percent accuracy jump 😄
 
+---
+
+## 📊 GitHub Stats:
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tejas3104&theme=radical&background=0D1117" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tejas3104&theme=radical" />
+</p>
 ---
 
 ## 💻 Tech Stack:
@@ -61,10 +71,6 @@
 
 ---
 
-## 📊 GitHub Stats:
-
-![Tejas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tejas3104&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tejas3104&layout=compact&theme=radical)
 
 ---
 
